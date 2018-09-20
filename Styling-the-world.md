@@ -14,11 +14,13 @@ node_modules
         |   |----default
         |        |
         |        |----index.css
+        |        |----index.legacy_browsers.css
         |        |----index.scss
         |        |----variables.scss
         |   |----pumpkin
         |        |
         |        |----index.css
+        |        |----index.legacy_browsers.css
         |        |----index.scss
         |        |----variables.scss
         | 
