@@ -32,3 +32,28 @@ node_modules
 
 ### Storybook 
 
+```
+landing-page-book
+    |
+    |---src
+        |
+        |---themes
+        |   |
+        |   |----default
+        |        |
+        |        |----index.css
+        |        |----index.sass
+        |   |----pumpkin
+        |        |
+        |        |----index.css
+        |        |----index.sass
+        | 
+        |---components
+        |   |
+        |   |---Hero
+        |       |
+        |       |---Hero.js
+        |       |---style.scss
+        
+```
+
