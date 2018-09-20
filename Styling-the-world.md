@@ -14,11 +14,13 @@ node_modules
         |   |----default
         |        |
         |        |----index.css
-        |        |----index.sass
+        |        |----index.scss
+        |        |----variables.scss
         |   |----pumpkin
         |        |
         |        |----index.css
-        |        |----index.sass
+        |        |----index.scss
+        |        |----variables.scss
         | 
         |---components
         |   |
@@ -42,11 +44,13 @@ landing-page-book
         |   |----default
         |        |
         |        |----index.css
-        |        |----index.sass
+        |        |----index.scss
+        |        |----variables.scss
         |   |----pumpkin
         |        |
         |        |----index.css
-        |        |----index.sass
+        |        |----index.scss
+        |        |----variables.scss
         | 
         |---components
         |   |
