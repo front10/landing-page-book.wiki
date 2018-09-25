@@ -71,7 +71,7 @@ class MyComponent extends Component {
 }
 ```
 
-<img src="./assets/images/demo/btn-default.png" alt="Default button">
+<img src="https://github.com/front10/landing-page-book/raw/master/assets/images/demo/btn-default.png" alt="Default button">
 
 if you want create a theme for button, create a `custom-theme.css` with the following content and import it into your app:
 
@@ -94,4 +94,4 @@ class MyComponent extends Component {
 }
 ```
 
-<img src="./assets/images/demo/btn-custom.png" alt="Custom button">
+<img src="https://github.com/front10/landing-page-book/raw/master/assets/images/demo/btn-custom.png" alt="Custom button">
