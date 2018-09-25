@@ -1,17 +1,3 @@
-<h1 style="text-align: center;">
-    <a href="http://front10.com/">
-        <img src="https://github.com/front10/landing-page-book/raw/master/assets/images/logo/logo-frton10.jpg" alt="Front10 Component Explorer" width="200">
-    </a>
-</h1>
-
-# Landing Page Book
-
-`@front10/landing-page-book` is a kit of landing-page components to be share across the web.
-
-[![standard-readme compliant](https://img.shields.io/badge/standard--readme-OK-green.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
-
-## Theming
-
 Customize @front10/landing-page-book with our built-in Css variables for global style preferences for easy theming and component changes.
 
 ## File structure
