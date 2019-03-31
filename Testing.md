@@ -63,3 +63,20 @@ The platform is being used by more than twenty airlines around the world and all
 
 * **The team, the team, the team, staying together is your most powerful weapon…**
   * Projects, products, timelines, ideas, all of these are very important, but the opportunity of working together as a team towards a common goal is what creates the magic, all the human connections that this creates, emotions, mutual respect, and being confident that somebody is going to have your back when you are falling has no equal.
+
+**Why does this talk need to happen? Why are you excited about it?**
+
+In our opinion, this talk is NOT about showing the world the awesomeness of our platform (because it is not awesome yet ;)). It is about putting in front of the community, these real examples of situations that a small team have been dealing with for the last two years. We made huge mistakes and did some really cool things. Our biggest hope with this talk is that the community can benefit in some way from these experiences. 
+
+In addition, we wish to express how the non-technical side such as showing the power of the iteration word, the ability to take good and bad decisions and accept their consequences, the power of staying together as a team all this applied.  In our own context, and that of the development process, this could make the audience reflect on the human part of the software development process.
+
+**Why are you the right person to give it?**
+
+I had the opportunity and privilege to be guiding the team during this journey and also being responsible for most of the technical and non-technical decisions. I have suffered and enjoyed every step from the front line. So every page of the story is a very accurate reflection of the true experience.
+
+To be totally transparent, I’m a brand new speaker, I don’t have online recordings or anything like that. I had made the mistake in my career that, even when I love to speak to people, I don’t put that into my priorities. I used to be very good at speaking at school, college and work, I also had played guitar and sang in front of a lot of people (I don’t know if that counts here ;) hahaha).  So, guys if you give me the opportunity I can send you online recordings of the talk every week three months before the Event and you can kick me out without compromise if you feel that they are not good enough.
+
+## Bio
+
+I'm Dariel, a front-end lover from the heart, I have created some open source projects such as AniJS, AniCollection, and SmartComments. I formerly worked as a front-end lead developer at Everymundo, developing a bunch awesome stuff with great frameworks like React. Now working as one of the Technical Leads and founders of Front10, in which we are working to develop a process to create awesome React components as fast and efficient as the boundaries of technology allow us.
+
