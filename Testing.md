@@ -1,6 +1,9 @@
-# React is cool and humans are awesome... A true story about a team, components and millions of users.
 
-## Abstract
+***
+
+### React is cool and humans are awesome... A true story about a team, components and millions of users.
+
+#### Abstract
 
 Who wants to hear a true story about how a small team built, maintained and kept growing a React based platform used by millions of users daily? Want to know our pitfalls, challenges, and lessons learned during this journey? 
 
@@ -17,7 +20,7 @@ The platform is being used by more than twenty airlines around the world and all
 - Client-Side Component Encapsulation.
 - Very diverse user base, all around the globe.
 
-## Details
+#### Details
 
 * **Brief introduction…**
   * Putting the audience on context, talking about the goals of the platform and the problems it tries to solve.
@@ -76,7 +79,7 @@ I had the opportunity and privilege to be guiding the team during this journey a
 
 To be totally transparent, I’m a brand new speaker, I don’t have online recordings or anything like that. I had made the mistake in my career that, even when I love to speak to people, I don’t put that into my priorities. I used to be very good at speaking at school, college and work, I also had played guitar and sang in front of a lot of people (I don’t know if that counts here ;) hahaha).  So, guys if you give me the opportunity I can send you online recordings of the talk every week three months before the Event and you can kick me out without compromise if you feel that they are not good enough.
 
-## Bio
+#### Bio
 
 I'm Dariel, a front-end lover from the heart, I have created some open source projects such as AniJS, AniCollection, and SmartComments. I formerly worked as a front-end lead developer at Everymundo, developing a bunch awesome stuff with great frameworks like React. Now working as one of the Technical Leads and founders of Front10, in which we are working to develop a process to create awesome React components as fast and efficient as the boundaries of technology allow us.
 
